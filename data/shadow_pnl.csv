@@ -166,3 +166,4 @@ date,day_type,da_basis,cost_aware,bm_basis,da_net,id_net,bm_net,total_revenue,to
 2026-11-26,🟡 amber,reg_demand,True,real_da,72653.82,13284.9,15988.97,207539.85,105612.17,101927.68
 2026-11-27,🟡 amber,reg_demand,True,real_da,70957.53,14007.54,26585.65,237228.2,125677.48,111550.72
 2026-11-28,🟡 amber,mean_7,True,real_da,36899.06,1614.03,4356.56,127584.9,84715.26,42869.64
+2026-11-29,🟡 amber,mean_7,True,real_da,38707.27,1087.81,4245.79,132217.35,88176.48,44040.87
