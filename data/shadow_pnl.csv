@@ -191,3 +191,4 @@ date,day_type,da_basis,cost_aware,bm_basis,da_net,id_net,bm_net,total_revenue,to
 2026-12-21,🔴 red,mean_7,True,real_da,24207.32,100.69,0.0,60743.19,36435.18,24308.01
 2026-12-22,🔴 red,mean_7,True,real_da,32082.89,446.16,-110.45,80457.13,48038.53,32418.6
 2026-12-23,🟡 amber,mean_7,True,real_da,12474.78,0.0,0.0,45876.0,33401.23,12474.78
+2026-12-24,🟢 green,mean_7,True,real_da,33953.32,18535.28,28747.7,90327.39,9091.08,81236.31
